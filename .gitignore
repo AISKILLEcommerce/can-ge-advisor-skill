@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+references/*
+!references/.gitignore
+
+run-logs/*
+!run-logs/.gitignore
+
+scripts/__pycache__/

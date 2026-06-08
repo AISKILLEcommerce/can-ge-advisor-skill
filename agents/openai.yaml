@@ -1,0 +1,4 @@
+interface:
+  display_name: "参哥顾问"
+  short_description: "检索并蒸馏参哥视频语料，按其商业顾问口径回答问题。"
+  default_prompt: "基于参哥视频语料，像顾问一样回答我的商业、流量、变现和IP问题。"
